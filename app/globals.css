@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 纯黑色主题 */
+html, body {
+  background-color: #000000; /* 纯黑色 */
+  color: #ffffff; /* 纯白色 */
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 自定义滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444444;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666666;
+}
+
+/* 确保输入框在黑色主题下可见 */
+input[type="text"], input[type="email"], input[type="password"], textarea {
+  color: #ffffff !important;
+  background-color: #111111 !important; /* 深灰色 */
+  border-color: #333333 !important; /* 中灰色 */
+}
+
+input[type="text"]::placeholder, input[type="email"]::placeholder, input[type="password"]::placeholder, textarea::placeholder {
+  color: #666666 !important; /* 浅灰色 */
+}
+
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus, textarea:focus {
+  border-color: #6b7280 !important; /* gray-500 */
+  /* 移除默认的box-shadow，让组件自己控制光晕效果 */
+}
